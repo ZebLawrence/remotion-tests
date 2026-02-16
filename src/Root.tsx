@@ -21,6 +21,9 @@ import { TransitionsDemo } from "./compositions/transitions/TransitionsDemo";
 import { LayoutUtilsDemo } from "./compositions/layout-utils/LayoutUtilsDemo";
 import { FontsDemo } from "./compositions/fonts/FontsDemo";
 
+// Effects
+import { MatrixRain } from "./compositions/effects/MatrixRain";
+
 // Extras
 import { AnimatedEmojiDemo } from "./compositions/extras/AnimatedEmojiDemo";
 import { GifDemo } from "./compositions/extras/GifDemo";
@@ -187,6 +190,16 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="ZodTypesDemo"
         component={ZodTypesDemo}
+        durationInFrames={300}
+        fps={FPS}
+        width={CANVAS_WIDTH}
+        height={CANVAS_HEIGHT}
+      />
+
+      {/* Effects */}
+      <Composition
+        id="MatrixRain"
+        component={MatrixRain}
         durationInFrames={300}
         fps={FPS}
         width={CANVAS_WIDTH}
